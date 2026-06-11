@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Overwatch 2 - 샵</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="account-page">
+    <header class="topbar">
+      <a class="logo" href="index.html#hero" aria-label="Overwatch 2">
+        OVERWATCH<span>2</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="index.html#news">새소식</a>
+        <div class="nav-item has-sub">
+          <a href="index.html#heroes">영웅</a>
+          <div class="submenu">
+            <a href="hero-gallery.html">영웅 갤러리</a>
+            <a href="https://overwatch.blizzard.com/ko-kr/rates/" target="_blank" rel="noopener">영웅 통계</a>
+          </div>
+        </div>
+        <a href="index.html#season">시즌</a>
+        <div class="nav-item has-sub">
+          <a href="index.html#community">게임 정보</a>
+          <div class="submenu">
+            <a href="index.html#media">자료실</a>
+            <a href="index.html#patch">패치노트</a>
+          </div>
+        </div>
+        <div class="nav-item has-sub">
+          <a href="#community">커뮤니티</a>
+          <div class="submenu">
+            <a href="#">토론장</a>
+            <a href="#">플레이어 프로필</a>
+            <a href="#">오버워치 e스포츠</a>
+          </div>
+        </div>
+        <a href="shop.html" aria-current="page">샵</a>
+      </nav>
+
+      <div class="top-actions">
+        <div class="search-wrap">
+          <button class="icon-btn" type="button" aria-label="검색" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m2-5c0 3.9-3.1 7-7 7s-7-3.1-7-7 3.1-7 7-7 7 3.1 7 7" /></svg>
+          </button>
+          <div class="search-menu">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m2-5c0 3.9-3.1 7-7 7s-7-3.1-7-7 3.1-7 7-7 7 3.1 7 7" /></svg>
+              <input type="text" placeholder="플레이어 프로필" aria-label="플레이어 프로필 검색" />
+            </div>
+          </div>
+        </div>
+        <div class="profile-wrap">
+          <button class="profile-btn" type="button" aria-label="프로필" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0" /></svg>
+          </button>
+          <div class="profile-menu">
+            <a class="bnet-login-btn" href="login.html">로그인</a>
+            <a class="pm-item" href="overwatch-profile.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 19.75v-1.5a3 3 0 0 0-3-3H9a3 3 0 0 0-3 3v1.5M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2s10 4.477 10 10m-7-2.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0" /></svg>
+              오버워치 프로필
+            </a>
+            <a class="pm-item" href="account.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" /></svg>
+              계정 관리
+            </a>
+            <a class="pm-item" href="signup.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M18.5 2.5a2.121 2.121 0 1 1 3 3L12 15l-4 1 1-4z" /></svg>
+              무료 회원 가입
+            </a>
+            <div class="pm-divider"></div>
+            <a class="pm-item" href="support.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3m.08 4h.01M22 12c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2s10 4.477 10 10" /></svg>
+              고객지원
+            </a>
+            <a class="pm-item" href="shop.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 3-4h12l3 4M3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6M3 6h18m-5 4a4 4 0 1 1-8 0" /></svg>
+              샵
+            </a>
+            <a class="pm-item" href="download.html">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5m0 0 5-5m-5 5V3" /></svg>
+              Battle.net 앱 다운로드
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="account-shell">
+        <div class="account-copy">
+          <span>BATTLE.NET SHOP</span>
+          <h1>샵</h1>
+          <p>오버워치 2 상품, 배틀 패스, 꾸미기 아이템을 둘러보는 쇼핑 화면입니다.</p>
+        </div>
+        <div class="account-panel">
+          <div class="account-panel-head">
+            <strong>샵</strong>
+            <a href="index.html#hero">홈으로</a>
+          </div>
+          <div class="account-product-grid">
+              <article><span>추천</span><strong>오버워치 코인</strong><p>스킨과 꾸미기 아이템 구매에 사용합니다.</p></article>
+              <article><span>시즌</span><strong>배틀 패스</strong><p>시즌 보상과 프리미엄 보상을 확인합니다.</p></article>
+              <article><span>영웅</span><strong>꾸미기 아이템</strong><p>스킨, 감정 표현, 하이라이트 연출을 둘러봅니다.</p></article>
+            </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>BLIZZARD</strong>
+      <nav>
+        <a href="#">회사 소개</a>
+        <a href="#">채용 정보</a>
+        <a href="#">고객지원</a>
+        <a href="#">문의하기</a>
+        <a href="#">보도 자료</a>
+        <a href="#">API</a>
+        <a href="#">Battle.net PC방</a>
+      </nav>
+      <div class="socials" aria-label="소셜 링크">
+        <a href="#">X</a>
+        <a href="#">F</a>
+        <a href="#">Y</a>
+        <a href="#">I</a>
+        <a href="#">D</a>
+      </div>
+    </footer>
+  </body>
+</html>
+
